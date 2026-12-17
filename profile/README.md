@@ -26,6 +26,8 @@
 
   *Jellyfin plus sin, a little temptation for your media server; said JELLY-sin*
 
+  **Community:** [Discord](https://discord.gg/xrNmh56vb7)
+
 </div>
 
 JellySin provides independent plugins for Jellyfin 12, backed by shared release
