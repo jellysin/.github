@@ -9,7 +9,7 @@
     <img src="jellysin-wide.png" alt="JellySin — independent plugins for Jellyfin 12" width="100%">
   </picture>
 
-JellySin builds independent plugins for Jellyfin 12 from one plugin repository.
+JellySin builds independent plugins for people who run a Jellyfin 12 server.
 
 [![Release](https://img.shields.io/static/v1?label=release&message=v0.1.1&style=for-the-badge&color=3b82f6&labelColor=111a35)](https://github.com/jellysin/.github/releases) <!-- x-release-please-version -->
 [![CI](https://github.com/jellysin/.github/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jellysin/.github/actions/workflows/ci.yml)
@@ -23,18 +23,18 @@ JellySin builds independent plugins for Jellyfin 12 from one plugin repository.
 
 </div>
 
-They are for people who run a Jellyfin 12 server and want more features.
+All plugins install and update from one plugin repository.
 
 **Status:** The Last.fm plugin (0.x series), the plugin repository and
-release-helper have releases today. Trakt is in development with no release and
-SnatchArr is in the design stage. Plugins appear after their first approved
-release.
+release-helper have releases today. The Trakt plugin is in development with no
+release, and the SnatchArr plugin is in the design stage. A plugin appears in
+the repository after its first approved release.
 
 ## Start here
 
-- **Install a plugin in Jellyfin 12:** in the Jellyfin dashboard, open plugin
-  repositories, add the [repo](https://github.com/jellysin/repo) manifest
-  address below, and install **JellySin Last.fm** from the catalogue:
+- **Install the Last.fm plugin:** you need Jellyfin 12.4 or later. In the
+  dashboard, open plugin repositories and add the address below. Install
+  **JellySin Last.fm** from the catalogue, then restart Jellyfin.
 
   ```text
   https://raw.githubusercontent.com/jellysin/repo/main/manifest.json
@@ -64,18 +64,14 @@ flowchart TD
   classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
   classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
 
-  lastfm["plugin-lastfm<br/>released"]:::input
-  trakt["plugin-trakt<br/>in development"]:::input
-  snatcharr["plugin-snatcharr<br/>design stage"]:::input
+  plugins["Plugins<br/>Last.fm: released<br/>Trakt: in development<br/>SnatchArr: design stage"]:::input
   helper["release-helper<br/>reproducible packages"]:::step
   catalogue["repo<br/>plugin repository"]:::step
   jellyfin["Jellyfin 12<br/>plugin catalogue"]:::decide
 
-  lastfm --> helper
-  trakt -.-> helper
-  snatcharr -.-> helper
-  helper --> catalogue
-  catalogue --> jellyfin
+  plugins -->|packaged by| helper
+  helper -->|adds a release to| catalogue
+  catalogue -->|installs in| jellyfin
 ```
 
 ## Community and licence
@@ -91,9 +87,9 @@ flowchart TD
   report vulnerabilities privately per
   [SECURITY.md](https://github.com/jellysin/.github/blob/main/SECURITY.md), or
   join [Discord](https://discord.gg/xrNmh56vb7).
-- **Licence:** new source code uses the
+- **Licence:** the projects use the
   [European Union Public Licence 1.2](https://github.com/jellysin/.github/blob/main/LICENSE)
-  (EUPL-1.2).
+  (EUPL-1.2), except plugin-snatcharr, which is GPL-3.0-or-later.
 
 ## Standards and governance
 
