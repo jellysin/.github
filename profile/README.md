@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<!-- A centred header needs inline HTML, a banner image, indented headings and
-     badge lines past 80 columns, so those rules are off for this file.
-     The prose below still wraps at 80. -->
+<!-- A centred header needs inline HTML, a banner image and badge
+     lines past 80 columns, so those rules are off for this file.
+     The prose below still wraps at 80 where links allow. -->
 <div align="center">
 
   <picture>
@@ -32,8 +32,9 @@ the repository after its first approved release.
 
 ## Start here
 
-- **Install the Last.fm plugin:** you need Jellyfin 12.4 or later. In the
-  dashboard, open plugin repositories and add the address below. Install
+- **Install the Last.fm plugin:** you need Jellyfin 12.4 or later, as set in
+  [plugin.json](https://github.com/jellysin/plugin-lastfm/blob/main/plugin.json).
+  In the dashboard, open plugin repositories and add the address below. Install
   **JellySin Last.fm** from the catalogue, then restart Jellyfin.
 
   ```text
@@ -87,14 +88,21 @@ flowchart TD
   report vulnerabilities privately per
   [SECURITY.md](https://github.com/jellysin/.github/blob/main/SECURITY.md), or
   join [Discord](https://discord.gg/xrNmh56vb7).
-- **Licence:** the projects use the
+- **Licence:** project code uses the
   [European Union Public Licence 1.2](https://github.com/jellysin/.github/blob/main/LICENSE)
-  (EUPL-1.2), except plugin-snatcharr, which is GPL-3.0-or-later.
+  (EUPL-1.2). plugin-snatcharr is GPL-3.0-or-later because it
+  [links against Jellyfin](https://github.com/jellysin/plugin-snatcharr#licence).
+  Each repository lists files under other licences.
 
 ## Standards and governance
 
-- **Code standards:** [HISS-21](https://github.com/jellysin/.github/blob/main/AGENTS.md) and [NASA/JPL Power of 10](https://github.com/jellysin/.github/blob/main/docs/principles.md) require bounded, deterministic code.
-- **Delivery rules:** [Conventional Commits](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md) and release-please drive [Releases](https://github.com/jellysin/.github/releases) and [CHANGELOG.md](https://github.com/jellysin/.github/blob/main/CHANGELOG.md).
+- **Code standards:** [HISS-21](https://github.com/jellysin/.github/blob/main/AGENTS.md) and
+  [NASA/JPL Power of 10](https://github.com/jellysin/.github/blob/main/docs/principles.md)
+  require bounded, deterministic code.
+- **Delivery rules:** [Conventional Commits](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)
+  and release-please drive
+  [Releases](https://github.com/jellysin/.github/releases) and
+  [CHANGELOG.md](https://github.com/jellysin/.github/blob/main/CHANGELOG.md).
 
 [![CodeQL](https://github.com/jellysin/.github/actions/workflows/codeql.yml/badge.svg?branch=main&event=push)](https://github.com/jellysin/.github/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://img.shields.io/badge/OpenSSF-Scorecard-06b6d4?style=for-the-badge&labelColor=111a35)](https://scorecard.dev/viewer/?uri=github.com/jellysin/.github)
