@@ -70,7 +70,7 @@ flowchart TD
   catalogue["repo<br/>plugin repository"]:::step
   jellyfin["Jellyfin 12<br/>plugin catalogue"]:::decide
 
-  plugins -->|packaged by| helper
+  plugins -->|releases packaged by| helper
   helper -->|adds a release to| catalogue
   catalogue -->|installs in| jellyfin
 ```
@@ -92,7 +92,8 @@ flowchart TD
   [European Union Public Licence 1.2](https://github.com/jellysin/.github/blob/main/LICENSE)
   (EUPL-1.2). plugin-snatcharr is GPL-3.0-or-later because it
   [links against Jellyfin](https://github.com/jellysin/plugin-snatcharr#licence).
-  Each repository lists files under other licences.
+  Some files carry another licence, stated in the file or in a LICENSE file
+  next to it.
 
 ## Standards and governance
 
