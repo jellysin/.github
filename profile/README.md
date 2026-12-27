@@ -1,114 +1,113 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<!-- A centred header needs inline HTML, a banner image, indented headings and
-     badge lines past 80 columns, so those rules are off for this file.
-     The prose below still wraps at 80. -->
+<!-- A centred header needs inline HTML, a banner image and badge
+     lines past 80 columns, so those rules are off for this file.
+     The prose below still wraps at 80 where links allow. -->
 <div align="center">
 
-  <img src="jellysin-readme-banner.svg" alt="JellySin — independent plugins for Jellyfin 12" height="120" />
+  <picture>
+    <source media="(max-width: 540px)" srcset="jellysin-phone.png">
+    <img src="jellysin-wide.png" alt="JellySin — independent plugins for Jellyfin 12" width="100%">
+  </picture>
 
-  <!-- README-STANDARD badge block: one group, fixed order (docs/README-STANDARD.md) -->
-  <!-- 1 release/version -->
-  [![Release](https://img.shields.io/static/v1?label=release&message=v0.1.1&style=for-the-badge&color=3b82f6&labelColor=111a35)](https://github.com/jellysin/.github/releases) <!-- x-release-please-version -->
-  <!-- 2 CI/build -->
-  [![CI](https://github.com/jellysin/.github/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jellysin/.github/actions/workflows/ci.yml)
-  <!-- 3 security/scorecard -->
-  [![CodeQL](https://github.com/jellysin/.github/actions/workflows/codeql.yml/badge.svg?branch=main&event=push)](https://github.com/jellysin/.github/actions/workflows/codeql.yml)
-  [![OpenSSF Scorecard](https://img.shields.io/badge/OpenSSF-Scorecard-06b6d4?style=for-the-badge&labelColor=111a35)](https://scorecard.dev/viewer/?uri=github.com/jellysin/.github)
-  [![CodeRabbit](https://img.shields.io/badge/Reviews-CodeRabbit-8b5cf6?style=for-the-badge&logo=coderabbit&logoColor=white&labelColor=111a35)](https://coderabbit.ai)
-  <!-- 4 standards -->
-  [![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/AGENTS.md)
-  [![Power of 10](https://img.shields.io/badge/NASA_JPL-Power_of_10-3b82f6?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/docs/principles.md)
-  [![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)
-  <!-- 5 licence -->
-  [![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/LICENSE)
+JellySin builds independent plugins for people who run a Jellyfin 12 server.
 
-  **Independent plugins for Jellyfin 12, with shared release tooling and one Plugin Repository**
+[![Release](https://img.shields.io/static/v1?label=release&message=v0.1.1&style=for-the-badge&color=3b82f6&labelColor=111a35)](https://github.com/jellysin/.github/releases) <!-- x-release-please-version -->
+[![CI](https://github.com/jellysin/.github/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jellysin/.github/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/LICENSE)
 
-  *Jellyfin plus sin, a little temptation for your media server; said JELLY-sin*
-
-  **Community:** [Discord](https://discord.gg/xrNmh56vb7)
+  [Plugin repository](https://github.com/jellysin/repo) ·
+  [Principles](https://github.com/jellysin/.github/blob/main/docs/principles.md) ·
+  [Contributing](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md) ·
+  [Support](https://github.com/jellysin/.github/blob/main/SUPPORT.md) ·
+  [Discord](https://discord.gg/xrNmh56vb7)
 
 </div>
 
-JellySin provides independent plugins for Jellyfin 12, backed by shared release
-tooling and a single Plugin Repository. Each plugin owns its code and release
-cycle, while sharing common engineering principles, reproducible release
-packaging, and automated governance.
+All plugins install and update from one plugin repository.
 
-## Why JellySin
+**Status:** The Last.fm plugin (0.x series), the plugin repository and
+release-helper have releases today. The Trakt plugin is in development with no
+release, and the SnatchArr plugin is in the design stage. A plugin appears in
+the repository after its first approved release.
 
-A Jellyfin server gains a feature without a fork: one plugin, one
-repository, one install source. Development happens in public, and the shared
-release automation builds reproducible packages, verifies each release and
-updates the Plugin Repository.
+## Start here
 
-## Get started
+- **Install the Last.fm plugin:** you need Jellyfin 12.4 or later, as set in
+  [plugin.json](https://github.com/jellysin/plugin-lastfm/blob/main/plugin.json).
+  In the dashboard, open plugin repositories and add the address below. Install
+  **JellySin Last.fm** from the catalogue, then restart Jellyfin.
 
-Plugin Repository URL for approved plugin releases:
+  ```text
+  https://raw.githubusercontent.com/jellysin/repo/main/manifest.json
+  ```
 
-```text
-https://raw.githubusercontent.com/jellysin/repo/main/manifest.json
+- **Configure Last.fm:**
+  [plugin-lastfm](https://github.com/jellysin/plugin-lastfm) covers scrobbling,
+  favourites, insights, discovery and playlists.
+- **Propose a change:**
+  [CONTRIBUTING.md](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)
+  sets out branch, pull request and verification rules.
+
+## Projects
+
+| Project | What it does | State |
+| :--- | :--- | :--- |
+| [plugin-lastfm](https://github.com/jellysin/plugin-lastfm) | Scrobbling, favourites, insights, discovery and playlists. | released |
+| [plugin-trakt](https://github.com/jellysin/plugin-trakt) | Scrobbling, watched history, ratings, watchlists and lists; no release yet. | in development |
+| [plugin-snatcharr](https://github.com/jellysin/plugin-snatcharr) | Connects Jellyfin to [SnatchArr](https://github.com/lusoris/SnatchArr); plugin code not written. | design stage |
+| [release-helper](https://github.com/jellysin/release-helper) | Reproducible packages, verified releases and updates of the plugin repository. | released |
+| [repo](https://github.com/jellysin/repo) | The plugin repository, one address to add in Jellyfin. | released |
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
+flowchart TD
+  classDef input fill:#0b1020,stroke:#06b6d4,stroke-width:2px,color:#e2e8f0
+  classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
+  classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
+
+  plugins["Plugins<br/>Last.fm: released<br/>Trakt: in development<br/>SnatchArr: design stage"]:::input
+  helper["release-helper<br/>reproducible packages"]:::step
+  catalogue["repo<br/>plugin repository"]:::step
+  jellyfin["Jellyfin 12<br/>plugin catalogue"]:::decide
+
+  plugins -->|releases packaged by| helper
+  helper -->|adds a release to| catalogue
+  catalogue -->|installs in| jellyfin
 ```
 
-Plugins appear after their first approved release.
+## Community and licence
 
-## At a glance
-
-JellySin coordinates plugin development, packaging, and distribution across
-dedicated repositories:
-
-- [Last.fm](https://github.com/jellysin/plugin-lastfm): music listening,
-  favourites, metadata and discovery integration, currently in development.
-- [Release helper](https://github.com/jellysin/release-helper): reproducible
-  packages, verified releases and Plugin Repository updates.
-- [Plugin Repository](https://github.com/jellysin/repo): one installation source
-  for JellySin plugins.
-
-## Guides and reference
-
-- [Engineering principles](https://github.com/jellysin/.github/blob/main/docs/principles.md):
-  baseline rules for small, bounded implementations, error handling, performance,
-  and accessibility.
-- [Release helper documentation](https://github.com/jellysin/release-helper):
-  shared release automation and manifest generation workflows.
-
-## Contribute
-
-Development happens in public. Read
-[CONTRIBUTING.md](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)
-before proposing changes. Contributions follow topic branches, pull requests
-with Conventional Commit titles, and squash merges.
-
-## Roadmap and releases
-
-Plugins appear after their first approved release:
-
-- **Last.fm integration**: in development
-  ([plugin-lastfm](https://github.com/jellysin/plugin-lastfm)).
-- **Release pipeline**: automated via release-please and
-  [Release helper](https://github.com/jellysin/release-helper). See the
-  [Releases](https://github.com/jellysin/.github/releases) page and track
-  version history in
-  [CHANGELOG.md](https://github.com/jellysin/.github/blob/main/CHANGELOG.md).
-
-## Upstream and licence
-
-JellySin builds independent plugins targeting
-[Jellyfin 12](https://github.com/jellyfin/jellyfin).
-
-New source code is licensed under the
-[European Union Public Licence 1.2](https://github.com/jellysin/.github/blob/main/LICENSE)
-(EUPL-1.2).
+- **Names:** **JellySin** combines Jellyfin plus sin, a little temptation for
+  your media server; said `JELLY-sin`. Plugins target
+  [Jellyfin 12](https://github.com/jellyfin/jellyfin) independently.
+- **Contribute:** development happens in public on topic branches with
+  Conventional Commit pull requests and squash merges; read
+  [CONTRIBUTING.md](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md).
+- **Support:** open bug reports in the affected repository per
+  [SUPPORT.md](https://github.com/jellysin/.github/blob/main/SUPPORT.md),
+  report vulnerabilities privately per
+  [SECURITY.md](https://github.com/jellysin/.github/blob/main/SECURITY.md), or
+  join [Discord](https://discord.gg/xrNmh56vb7).
+- **Licence:** project code uses the
+  [European Union Public Licence 1.2](https://github.com/jellysin/.github/blob/main/LICENSE)
+  (EUPL-1.2). plugin-snatcharr is GPL-3.0-or-later because it
+  [links against Jellyfin](https://github.com/jellysin/plugin-snatcharr#licence).
+  Some files carry another licence, stated in the file or in a LICENSE file
+  next to it.
 
 ## Standards and governance
 
-JellySin repositories adhere to declared engineering standards:
+- **Code standards:** [HISS-21](https://github.com/jellysin/.github/blob/main/AGENTS.md) and
+  [NASA/JPL Power of 10](https://github.com/jellysin/.github/blob/main/docs/principles.md)
+  require bounded, deterministic code.
+- **Delivery rules:** [Conventional Commits](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)
+  and release-please drive
+  [Releases](https://github.com/jellysin/.github/releases) and
+  [CHANGELOG.md](https://github.com/jellysin/.github/blob/main/CHANGELOG.md).
 
-- **HISS-21**: High-Integrity Software Standards covering control flow, error
-  handling, bounded loops, and deterministic execution
-  ([AGENTS.md](https://github.com/jellysin/.github/blob/main/AGENTS.md)).
-- **NASA/JPL Power of 10**: structural rules for safety-critical, bounded code
-  ([principles](https://github.com/jellysin/.github/blob/main/docs/principles.md)).
-- **Conventional Commits**: specification for commit messages paired with
-  release-please automation
-  ([CONTRIBUTING.md](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)).
+[![CodeQL](https://github.com/jellysin/.github/actions/workflows/codeql.yml/badge.svg?branch=main&event=push)](https://github.com/jellysin/.github/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://img.shields.io/badge/OpenSSF-Scorecard-06b6d4?style=for-the-badge&labelColor=111a35)](https://scorecard.dev/viewer/?uri=github.com/jellysin/.github)
+[![CodeRabbit](https://img.shields.io/badge/Reviews-CodeRabbit-8b5cf6?style=for-the-badge&logo=coderabbit&logoColor=white&labelColor=111a35)](https://coderabbit.ai)
+[![HISS-21](https://img.shields.io/badge/Standards-HISS--21-06b6d4?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/AGENTS.md)
+[![Power of 10](https://img.shields.io/badge/NASA_JPL-Power_of_10-3b82f6?style=for-the-badge&logo=nasa&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/docs/principles.md)
+[![Conventional Commits](https://img.shields.io/badge/Commits-Conventional-8b5cf6?style=for-the-badge&logo=conventionalcommits&logoColor=white&labelColor=111a35)](https://github.com/jellysin/.github/blob/main/CONTRIBUTING.md)
