@@ -23,12 +23,7 @@ JellySin builds independent plugins for people who run a Jellyfin 12 server.
 
 </div>
 
-All plugins install and update from one plugin repository.
-
-**Status:** The Last.fm plugin (0.x series), the plugin repository and
-release-helper have releases today. The Trakt plugin is in development with no
-release, and the SnatchArr plugin is in the design stage. A plugin appears in
-the repository after its first approved release.
+**JellySin Last.fm** is available in the plugin catalogue. Trakt is in development. The SnatchArr repository contains design documents only.
 
 ## Start here
 
@@ -50,13 +45,23 @@ the repository after its first approved release.
 
 ## Projects
 
-| Project | What it does | State |
-| :--- | :--- | :--- |
-| [plugin-lastfm](https://github.com/jellysin/plugin-lastfm) | Scrobbling, favourites, insights, discovery and playlists. | released |
-| [plugin-trakt](https://github.com/jellysin/plugin-trakt) | Scrobbling, watched history, ratings, watchlists and lists; no release yet. | in development |
-| [plugin-snatcharr](https://github.com/jellysin/plugin-snatcharr) | Connects Jellyfin to [SnatchArr](https://github.com/lusoris/SnatchArr); plugin code not written. | design stage |
-| [release-helper](https://github.com/jellysin/release-helper) | Reproducible packages, verified releases and updates of the plugin repository. | released |
-| [repo](https://github.com/jellysin/repo) | The plugin repository, one address to add in Jellyfin. | released |
+- [**plugin-lastfm**](https://github.com/jellysin/plugin-lastfm) ([docs](https://jellysin.github.io/plugin-lastfm/)) · *released*<br>
+  Scrobbling, favourites, insights, discovery and playlists.
+
+- [**plugin-trakt**](https://github.com/jellysin/plugin-trakt) ([docs](https://jellysin.github.io/plugin-trakt/)) · *in development*<br>
+  Scrobbling, watched history, ratings, watchlists and lists; no release yet.
+
+- [**plugin-snatcharr**](https://github.com/jellysin/plugin-snatcharr) ([docs](https://jellysin.github.io/plugin-snatcharr/)) · *design stage*<br>
+  Plans for connecting Jellyfin to [SnatchArr](https://github.com/lusoris/SnatchArr).
+
+- [**release-helper**](https://github.com/jellysin/release-helper) ([docs](https://jellysin.github.io/release-helper/)) · *released*<br>
+  Reproducible packages, verified releases and updates of the plugin repository.
+
+- [**repo**](https://github.com/jellysin/repo) ([docs](https://jellysin.github.io/repo/)) · *released*<br>
+  The plugin repository, one address to add in Jellyfin.
+
+- [**release-helper-sandbox**](https://github.com/jellysin/release-helper-sandbox) ([docs](https://jellysin.github.io/release-helper/status/#release-sandbox)) · *test only*<br>
+  Tests the release pipeline. **Do not install this plugin or add its test catalogue.**.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
