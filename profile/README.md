@@ -23,7 +23,7 @@ JellySin builds independent plugins for people who run a Jellyfin 12 server.
 
 </div>
 
-**JellySin Last.fm** is available in the plugin catalogue. Trakt is in development. The SnatchArr repository contains design documents only.
+**JellySin Last.fm** is available in the plugin catalogue. Trakt is in development. The SnatchArr plugin has no implementation or installable package yet.
 
 ## Start here
 
@@ -61,7 +61,7 @@ JellySin builds independent plugins for people who run a Jellyfin 12 server.
   The plugin repository, one address to add in Jellyfin.
 
 - [**release-helper-sandbox**](https://github.com/jellysin/release-helper-sandbox) ([docs](https://jellysin.github.io/release-helper/status/#release-sandbox)) · *test only*<br>
-  Tests the release pipeline. **Do not install this plugin or add its test catalogue.**.
+  Tests the release pipeline. **Do not install this plugin or add its test catalogue.**
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
